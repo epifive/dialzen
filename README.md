@@ -7,14 +7,14 @@
 [![Latest release](https://img.shields.io/github/v/release/epifive/dialzen?style=flat-square&label=release&color=4f5bd5)](https://github.com/epifive/dialzen/releases/latest)
 [![GitHub stars](https://img.shields.io/github/stars/epifive/dialzen?style=flat-square&color=b5791b)](https://github.com/epifive/dialzen/stargazers)
 
-**[Docs & guide on epifive.com](https://www.epifive.com/blog/dialzen-open-source-ai-voice-agent?utm_source=github&utm_medium=readme&utm_campaign=dialzen)** · **[Live demo](https://dialzen-demo.vercel.app)** · **[Download the latest release](https://github.com/epifive/dialzen/releases/latest)**
+**[Docs & guide on epifive.com](https://www.epifive.com/blog/dialzen-open-source-ai-voice-agent?utm_source=github&utm_medium=readme&utm_campaign=dialzen)** · **[Live demo](https://dialzen-demo.epifive.com)** · **[Download the latest release](https://github.com/epifive/dialzen/releases/latest)**
 
 **Open-source AI voice call agent platform — run your own AI phone agent SaaS.** Businesses create
 AI phone agents for inbound support, appointment booking and consented follow-ups. Built with
 Next.js 16, React 19 and Tailwind CSS 4. Runs on a VPS, Docker, cPanel (Node.js) or Vercel, with
 MySQL/MariaDB/TiDB or a zero-setup SQLite database.
 
-**Live demo:** https://dialzen-demo.vercel.app — log in with `demo@dialzen.app` / `demo12345`
+**Live demo:** https://dialzen-demo.epifive.com — log in with `demo@dialzen.app` / `demo12345`
 (data resets regularly; the demo uses the Simulated voice provider and never places real calls).
 
 ![Agent builder](marketing/final/screenshots/09-agents-and-templates.jpg)
